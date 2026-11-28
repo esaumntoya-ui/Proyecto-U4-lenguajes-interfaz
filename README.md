@@ -4,10 +4,11 @@ Proyecto de la Unidad 4 — Programación de dispositivos
 
 	
 Institución	Tecnológico Nacional de México, Campus Culiacán
-Asignatura	Lenguajes de Interfaz (SCC-1014)
+Asignatura	Lenguajes de Interfaz 
 Docente	Dr. José Luis Medina Jiménez
-Grupo	(completar)
-Integrantes	(completar)
+
+Integrantes	Soto Nieto Jesus Alfonso 
+Beltran Montoya Esau 
 Fecha	27 de noviembre de 2026
 Descripción
 
